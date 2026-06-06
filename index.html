@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoplink & ShopConnect – Complete User Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#0d1117;color:#e6edf3;line-height:1.7}
+header{background:#161b22;border-bottom:3px solid #238636;padding:40px 20px;text-align:center}
+header h1{color:#58a6ff;margin:6px 0}
+header p{color:#8b949e;max-width:1000px;margin:auto}
+nav{position:sticky;top:0;background:#161b22;border-bottom:1px solid #30363d;z-index:999}
+nav ul{display:flex;gap:8px;overflow:auto;list-style:none;padding:12px}
+nav a{color:#c9d1d9;text-decoration:none;padding:10px 14px;border-radius:6px}
+nav a:hover{background:#21262d;color:#58a6ff}
+section{max-width:1300px;margin:auto;padding:32px 20px}
+section h2{color:#58a6ff;border-left:4px solid #238636;padding-left:12px;margin-bottom:18px}
+section h3{margin:12px 0;color:#f0f6fc}
+.card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:22px;margin-bottom:18px}
+.card:hover{border-color:#58a6ff}
+.path{background:#0d1117;border-left:4px solid #238636;padding:12px;margin:12px 0;color:#58a6ff;font-family:Consolas,monospace;border-radius:4px}
+img,video{width:100%;border:1px solid #30363d;border-radius:8px;margin-top:12px}
+footer{background:#161b22;border-top:2px solid #238636;padding:24px;text-align:center;margin-top:30px}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#30363d}
+::-webkit-scrollbar-thumb:hover{background:#58a6ff}
+.status-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;max-width:1300px;margin:20px auto;padding:0 20px}
+.status{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:16px;text-align:center}
+.status b{display:block;color:#58a6ff;font-size:20px}
+</style>
+
+
+</head>
+<script>
+const reveals=document.querySelectorAll('.card, section');
+
+const revealOnScroll=()=>{
+  reveals.forEach(el=>{
+    const top=el.getBoundingClientRect().top;
+    if(top < window.innerHeight - 80){
+      el.classList.add('active','reveal');
+    }
+  });
+};
+
+window.addEventListener('scroll',revealOnScroll);
+revealOnScroll();
+</script>
+
+<body>
+
+<header>
+  <h1>PP Rollings</h1>
+<h1>Shoplink & ShopConnect
+     User Manual
+</h1>
+<p>Complete operational website guide for Shoplink & ShopConnect system covering software usage, report navigation, OEE understanding, HMI operation, downtime handling, sensors and alerts.</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#intro">Introduction</a></li>
+<li><a href="#shoplink">Shoplink & ShopConnect</a></li>
+<li><a href="#production">Production Reports</a></li>
+<li><a href="#oee">OEE</a></li>
+<li><a href="#HIGHESTRUNTIME">HIGHESTRUNTIME</a></li>
+<li><a href="#RUN TIME REPORT">RUN TIME REPORT</a></li>
+<li><a href="#hmi">HMI Operation</a></li>
+<li><a href="#Multiuser">Multiuser</a></li>
+</ul>
+</nav>
+
+<div class="status-bar">
+<div class="status"><small>Platform</small><b>ShopLink</b></div>
+<div class="status"><small>Module</small><b>ShopConnect</b></div>
+<div class="status"><small>Monitoring</small><b>Live</b></div>
+<div class="status"><small>Reports</small><b>OEE</b></div>
+</div>
+
+
+<section id="intro">
+<h2>Introduction</h2>
+<div class="card">
+<p>Shoplink & ShopConnect are two softwares designed to capture live machine data, detect run,idle,down conditions, count production cycles, calculate OEE and manage downtime efficiently. The system ensures reliable data capture using non-intrusive installation on  conventional machines.</p>
+</div>
+</section>
+
+<section id="shoplink">
+<h2>Shoplink & ShopConnect Overview</h2>
+<div class="card">
+<h3>Shoplink</h3>
+<p>Shoplink captures data from shopconnect, detects spindle and cycle status, counts production cycles and calculates OEE. It performs edge-level processing and supports reliable data capture.It sends us reports at the end of the day and we will be able to monitor live machine status with the help of this software</p>
+<h3>ShopConnect</h3>
+<p>ShopConnect connects shop-floor machines to the software platform for monitoring, analysis and productivity improvement.It receives the signal from the PLC and forward it to shop connect hence working of both the software is very essential.</p>
+</div>
+</section>
+
+<section id="production">
+<h2>Production Reports</h2>
+
+<div class="card">
+<h3>Production Report</h3>
+<p>Production Report shows detailed machine and production data for a selected date and time range. Reports can be exported in PDF or Excel format, the below given ways will gudie you to reach there.</p>
+<div class="path">PRODUCTION → PRODUCTION REPORT → MACHINE NAME → DATE → PDF / EXCEL</div>
+
+<div ><video controls>
+    <source src="How to check production  report.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video></div>
+</div>
+
+<div class="card">
+<h3>Loss Analysis</h3>
+<p>Loss Analysis identifies downtime, idle time and inefficiencies for improving machine utilization.</p>
+<div class="path">PRODUCTION → LOSS ANALYSIS → MACHINE NAME → DATE → REPORT</div>
+<div ><video controls>
+    <source src="How to check loss analysis.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video></div>
+</div>
+
+<div class="card">
+<h3>PData </h3>
+<p>PData is used to view and verify rejection entries. Admin login is mandatory.It shows you the excat break taken by the operator idle time and A downtime and B down time</p>
+<div class="path">PRODUCTION → PDATA → LOGIN → MACHINE NAME → DATE → SHOW DATA</div>
+<div ><img src="PDATA.jpeg" alt="PData Rejection Screen"></div>
+</div>
+</section>
+
+<section id="oee">
+<h2>OEE (Overall Equipment Effectiveness)</h2>
+<div class="card">
+<p><strong>OEE</strong> is a standard metric used to measure how effectively a machine is utilized during planned production time. It combines three factors:</p>
+<ul>
+<li><strong>Availability</strong> – Whether the machine was running when it was supposed to run</li>
+<li><strong>Performance</strong> – Whether the machine was running at its designed speed</li>
+<li><strong>Quality</strong> – Whether the produced parts were good or rejected</li>
+</ul>
+<p>OEE helps identify losses due to breakdowns, slow cycles, and quality issues.</p>
+
+<h3>How to Generate OEE Report</h3>
+<div class="path">PRODUCTION → OEE REPORT → ADMIN LOGIN → MACHINE NAME → DATE → SHIFT → TYPE → SHOW</div>
+
+<img src="OEE report.jpeg" alt="OEE Dashboard Example">
+<div ><video controls>
+    <source src="HOW OEE REPORT WORK.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video></div>
+
+</div>
+</section>
+
+<section id="RUN TIME REPORT">
+<h2>RUN TIME REPORT</h2>
+<div class="card">
+<p><strong>Runtime report</strong> Runtime report shows how the live trend of yesterdat report its shows the run time of all the machines along with the late start and ealy stop:</p>
+<ul>
+<li><strong>Runtime</strong> – Run time report for the all the machines </li>
+<li><strong>late start</strong> – Shows machines that started later than scheduled</li>
+<li><strong>Early Stop</strong> – Shows machines that stopped earlier than scheduled</li>
+</ul>
+<p>Runtime reports help identify losses due to breakdowns, slow cycles, and quality issues.</p>
+
+<h3>How to Generate Runtime Report</h3>
+<div class="path">PRODUCTION → RUNTIME REPORT → ADMIN LOGIN → MACHINE NAME → DATE → SHIFT → TYPE → SHOW</div>
+<div ><video controls>
+    <source src="Runtime report.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video></div>
+
+</div>
+</section>
+
+<section id="HIGHESTRUNTIME">
+<h2>HIGHESTRUNTIME</h2>
+<div class="card">
+<p><strong>Highest Runtime</strong> report shows the machines with the highest runtime  along with late start and early stop:</p>
+<ul>
+<li><strong>Runtime</strong> – Graph trend of Run time report for the all the machines </li>
+<li><strong>operator picture</strong> – Shows the picture of the operator who ran the machine best through out the day</li>
+<li><strong>Welcome Picture</strong> – Welcome picture along with safety reules changeable as per required. </li>
+</ul>
+<p>TV module is used to display real-time production data on large screens</p>
+
+<h3>How to start TV module</h3>
+<div class="path">Desktop-> PDf rotar</div>
+<div ><video controls>
+    <source src="HighestRuntime report.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video></div>
+
+</div>
+</section>
+
+
+<section id="otherreports">
+<h2>Additional Production Reports</h2>
+<div class="card">
+<h3>Late Start Report</h3>
+<p>Identifies machines that start later than scheduled time.Basically it shows the delay in starting the production.</p>
+<div class="path">PRODUCTION → LATE START → MACHINE → TIME → REPORT</div>
+<div ><span><img src="LATeSTART.jpeg" alt="LateStart"></span></div>
+</div>
+<div class="card">
+<h3>Early Stop Report</h3>
+<p>Identifies machines that stop production earlier than scheduled stop time.It will give you a detailed report just show below that which machine has been stopped earlier as compared than the scheduled time.</p>
+<div class="path">PRODUCTION → EARLY STOP → MACHINE → TIME → REPORT</div>
+<div ><span><img src="Earlystop.jpeg" alt="Earlystop will effect  the production"></span></div>
+</div>
+
+<div class="card">
+<h3>Send Email</h3>
+<p>Manually send production email reports for selected shift.We have to select the date and then we can send the email report of any desired shift like first or seccond.</p>
+<div class="path">PRODUCTION → SEND EMAIL → DATE → SHIFT or weekly</div>
+</section>
+
+<section id="config">
+<h2>System Configuration</h2>
+<div class="card">
+<h3>Plant Details</h3>
+<p>In this section of plant details we will fill up the details like the shift time week off and and person in charge its basically used in setup time if required then only changes can be done..</p>
+<div class="path">PRODUCTION → SEND EMAIL → DATE → SHIFT</div>
+<div class="path">MAIN → PLANT DETAILS → SHIFT DETAILS → WEEKOFF → ADD → SAVE</div>
+<div ><span><img src="Settiup up plant details.jpeg" alt="Plant details"></span></div>
+</div>
+<h3>CNC Operator</h3>
+<p>Assign CNC operators to machines and manage their access rights, if you want you can add update and delete operator name as per requirement. Just click on New then add the name and save changes will be done </p>
+<div class="path">MAIN → CNC OPERATOR → NAME → ID → ADD → SAVE</div>
+<div ><span><img src="setting up operator details.jpeg" alt="Operator details"></span></div>
+</div>
+
+<h3>Machine Information</h3>
+<p>Enter machine details like name id and it wwill get added in the software as it is required for getting the details of the machine.</p>
+<div class="path">MAIN → MACHINE INFORMATION → NEW → ADD → SAVE</div>
+<div ><span><img src="Setting up machine details.jpeg" alt="Machine details"></span></div>
+</div>
+<h3>Downtime Code</h3>
+<p>Define downtime codes for different reasons such as setup, maintenance, or material shortage, so basically when the machine is remaining idle for a longer period of time it will get locked in order to use it agian by the operator he has to put the code in the HMI screen with correct reason.</p>
+<div class="path">MAIN → DOWNTIME ENTRY CODE → DESIGNATION → CATEGORY → ADD → SAVE</div>
+<div ><span><img src="Downcodes.jpeg" alt="Downcodes details"></span></div>
+</div>
+<h3>Message Setting</h3>
+<p>Configure message settings for notifications and alerts if the system is down for a longer period of time it will sent alert message to the Plant head or the assigned people.</p>
+<div class="path">MAIN → MESSAGE SETTING → NAME → CONTACT NUMBER → DESIGNATION → DOWNCODE → ADD / UPDATE</div>
+</div>
+</section>
+
+<section id="hmi">
+<h2>HMI Operation (Operator Screen)</h2>
+<div class="card">
+<p>The HMI is installed near the operator. It displays target quantity, actual quantity, work order number, operator ID and employee ID and down codes.</p>
+<h3>Idle / Machine Lock Condition</h3>
+<p>When the machine remains idle beyond a set time, it gets locked and a popup appears asking the operator to select a downtime code.</p>
+<h3>Downcode Entry</h3>
+<p>Operator selects appropriate downcode to unlock the machine and resume production.</p>
+<div ><span><img src="WhatsApp Image 2026-01-28 at 2.30.18 PM.jpeg" alt="Downcodes details for machine"></span></div>
+<h3>Shift Change Entry</h3>
+<p>During shift change, operator must enter Employee ID, Work Order ID, Operation ID and job count type.This is basically required to monitor the changes in shift.</p>
+<div ><span><img src="shift change.jpeg" alt="Shiftchange monitor"></span></div>
+<h3>Production Status</h3>
+<p>Shows Cycle Time, Load/Unload Time, Spindle Time, ICD (Inter-Cycle Downtime) and BCD (Between-Cycle Downtime).</p>
+<h3>IO Status</h3>
+<p>Displays real-time machine state: Start, Stop, Spindle ON/OFF and Interlock.It will be observed in the HMI screen.</p>
+</div>
+</section>
+
+<section id="Multiuser">
+<h2>Multiuser</h2>
+<div class="card">
+<h3>Multi User</h3>
+<p>Multi user is used to generate report directly .</p>
+<h3>In multiuser you can directly do the login and check the reports</h3>
+<p>It is directly connected to the server you can check the live reports cycle by cycle.</p>
+
+</ul>
+</section>
+
+<footer>
+<p><strong>Antech Microsystem Pvt. Ltd.</strong></p>
+<p><strong>email: support@antechmicrosystem.com/rnd@antechmicrosystem.com</strong></p>
+</footer>
+
+<script>
+new Chart(document.getElementById('oeeChart'),{
+ type:'doughnut',
+ data:{labels:['Availability','Performance','Quality'],datasets:[{data:[85,78,92],backgroundColor:['#6366f1','#ef4444','#f59e0b'],borderWidth:0}]},
+ options:{plugins:{legend:{position:'bottom'}},animation:{duration:2000}}
+});
+</script>
+
+</body>
+</html>
